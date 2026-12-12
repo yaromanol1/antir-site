@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfcfe">
+  <title>antiR — исправление картавости на записи</title>
+  <meta name="description" content="Точечная правка дефектных звуков «р» в аудио- и видеоматериалах с сохранением оригинального голоса, интонации и естественности речи.">
+  <link rel="canonical" href="https://yaromanol1.github.io/antir-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="antiR — исправление картавости на записи">
+  <meta property="og:description" content="Точечная правка дефектных звуков «р» в аудио- и видеозаписях.">
+  <meta property="og:url" content="https://yaromanol1.github.io/antir-site/">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">
+            <img class="hero-logo" src="antir-logo.png" alt="antiR" width="854" height="271">&nbsp;—&nbsp;исправление
+            картавости <span>на записи</span>
+          </h1>
+          <p>Точечная правка дефектных звуков «р» в аудио- и видеоматериалах с сохранением оригинального голоса, интонации и естественности речи.</p>
+        </div>
+        <figure class="comparison">
+          <img src="sound-edit.svg" width="560" height="244"
+            alt="Дорожка фразы «Исправляю дефектные звуки». В слове «исправляю» размытая красная «р» обозначает исходный звук, чёткая зелёная «р» — исправленный.">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" id="examples" aria-labelledby="examples-title">
+      <div class="section-heading examples-heading">
+        <h2 id="examples-title">Примеры результатов работы</h2>
+        <div class="examples-controls" role="group" aria-label="Листать примеры" hidden>
+          <button type="button" aria-label="Предыдущий пример" aria-controls="examples-track" data-example-step="-1">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="m15 6-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" aria-label="Следующий пример" aria-controls="examples-track" data-example-step="1">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="examples-grid" id="examples-track" role="group" aria-label="Карусель примеров" tabindex="0">
+        <article class="example">
+          <h3>Андрей Бебуришвили</h3>
+          <figure class="example-version example-version--result">
+            <figcaption>После обработки</figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="beburishvili.webp" src="beburishvili-after.mp4" aria-label="Андрей Бебуришвили — после обработки"></video>
+          </figure>
+          <figure class="example-version example-version--original">
+            <figcaption>
+              <span>До обработки</span>
+              <a class="example-source" href="https://www.youtube.com/watch?v=c0ALcfrNsIQ" target="_blank" rel="noopener"
+                title="Перейти к первоисточнику" aria-label="Перейти к первоисточнику — Андрей Бебуришвили"></a>
+            </figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="beburishvili.webp" src="beburishvili-before.mp4" aria-label="Андрей Бебуришвили — до обработки"></video>
+          </figure>
+        </article>
+        <article class="example">
+          <h3>Иван Охлобыстин</h3>
+          <figure class="example-version example-version--result">
+            <figcaption>После обработки</figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="okhlobystin.webp" src="okhlobystin-after.mp4" aria-label="Иван Охлобыстин — после обработки"></video>
+          </figure>
+          <figure class="example-version example-version--original">
+            <figcaption>
+              <span>До обработки</span>
+              <a class="example-source" href="https://www.youtube.com/watch?v=WvFe-rHSnRE" target="_blank" rel="noopener"
+                title="Перейти к первоисточнику" aria-label="Перейти к первоисточнику — Иван Охлобыстин"></a>
+            </figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="okhlobystin.webp" src="okhlobystin-before.mp4" aria-label="Иван Охлобыстин — до обработки"></video>
+          </figure>
+        </article>
+        <article class="example">
+          <h3>Дмитрий Ларин</h3>
+          <figure class="example-version example-version--result">
+            <figcaption>После обработки</figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="larin.webp" src="larin-after.mp4" aria-label="Дмитрий Ларин — после обработки"></video>
+          </figure>
+          <figure class="example-version example-version--original">
+            <figcaption>
+              <span>До обработки</span>
+              <a class="example-source" href="https://rutube.ru/video/acc445bda87dea268b0b840725a2fd5d/" target="_blank" rel="noopener"
+                title="Перейти к первоисточнику" aria-label="Перейти к первоисточнику — Дмитрий Ларин"></a>
+            </figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="larin.webp" src="larin-before.mp4" aria-label="Дмитрий Ларин — до обработки"></video>
+          </figure>
+        </article>
+        <article class="example">
+          <h3>Александр Панчин</h3>
+          <figure class="example-version example-version--result">
+            <figcaption>После обработки</figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="panchin.webp" src="panchin-after.mp4" aria-label="Александр Панчин — после обработки"></video>
+          </figure>
+          <figure class="example-version example-version--original">
+            <figcaption>
+              <span>До обработки</span>
+              <a class="example-source" href="https://www.youtube.com/watch?v=PY1BE2avrBc" target="_blank" rel="noopener"
+                title="Перейти к первоисточнику" aria-label="Перейти к первоисточнику — Александр Панчин"></a>
+            </figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="panchin.webp" src="panchin-before.mp4" aria-label="Александр Панчин — до обработки"></video>
+          </figure>
+        </article>
+        <article class="example">
+          <h3>Анастасия Теплякова</h3>
+          <figure class="example-version example-version--result">
+            <figcaption>После обработки</figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="teplyakova.webp" src="teplyakova-after.mp4" aria-label="Анастасия Теплякова — после обработки"></video>
+          </figure>
+          <figure class="example-version example-version--original">
+            <figcaption>
+              <span>До обработки</span>
+              <a class="example-source" href="https://www.youtube.com/watch?v=1jnirlhobjA" target="_blank" rel="noopener"
+                title="Перейти к первоисточнику" aria-label="Перейти к первоисточнику — Анастасия Теплякова"></a>
+            </figcaption>
+            <video class="example-player" controls playsinline preload="none" width="480" height="270"
+              poster="teplyakova.webp" src="teplyakova-before.mp4" aria-label="Анастасия Теплякова — до обработки"></video>
+          </figure>
+        </article>
+      </div>
+      <template id="expand-example">
+        <button type="button" class="example-expand" aria-haspopup="dialog" aria-controls="video-window" title="Увеличить видео">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 4h6v6m0-6-7 7M10 20H4v-6m0 6 7-7"/>
+          </svg>
+        </button>
+      </template>
+      <dialog id="video-window" aria-labelledby="video-title">
+        <div class="video-toolbar">
+          <p id="video-title"></p>
+          <button type="button" aria-label="Вернуться к карточке" title="Вернуться к карточке">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="m6 6 12 12M6 18 18 6"/>
+            </svg>
+          </button>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="section section-tinted" id="technology" aria-labelledby="technology-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="technology-title">Особенности технологии</h2></div>
+        <div class="technology-grid">
+          <article>
+            <svg class="technology-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <rect x="34" y="12" width="28" height="72" rx="7"/>
+              <path d="M7 43v10m9-21v32m9-26v20m46-23v26m9-32v38m9-24v10"/>
+              <path class="detail" d="M42 35v26m6-36v46m6-30v14"/>
+            </svg>
+            <h3>Точечная правка</h3>
+            <p>Меняются только проблемные звуки. Тембр, индивидуальная манера речи, фон и акустика записи сохраняются.</p>
+          </article>
+          <article>
+            <svg class="technology-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <rect x="7" y="14" width="82" height="68" rx="6"/>
+              <path d="M7 30h82M7 66h82M23 14v16m17-16v16m16-16v16m17-16v16M23 66v16m17-16v16m16-16v16m17-16v16"/>
+              <path class="detail" d="M21 45v6m9-10v14m9-18v22m9-15v8m9-13v18m9-15v12m9-9v6"/>
+            </svg>
+            <h3>Без повторной записи</h3>
+            <p>Правка возможна на любом этапе подготовки материала. Подходят исходники, записи после студийной обработки и смонтированные видео. Речь остаётся синхронной с изображением.</p>
+          </article>
+          <article>
+            <svg class="technology-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <path d="M31 8v11M48 8v11M65 8v11M31 77v11m17-11v11m17-11v11M8 31h11M8 48h11M8 65h11m58-34h11M77 48h11M77 65h11"/>
+              <rect x="19" y="19" width="58" height="58" rx="8"/>
+              <path class="detail" d="M39 64V35m0 11a11 11 0 1 1 22 0 11 11 0 0 1-22 0Z" stroke-width="5"/>
+            </svg>
+            <h3>Собственная технология antiR</h3>
+            <p>Разработана специально для исправления картавости в русской речи.</p>
+          </article>
+          <article>
+            <svg class="technology-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <rect x="18" y="14" width="60" height="72" rx="7"/>
+              <path d="M34 14a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v8H34Z" fill="#fff"/>
+              <path d="M49 40h15M49 63h15"/>
+              <path class="detail" d="m29 39 5 5 8-10M29 62l5 5 8-10"/>
+            </svg>
+            <h3>Многоступенчатая проверка</h3>
+            <p>После программной проверки эксперт оценивает спорные фрагменты и решает, нужна ли дополнительная правка.</p>
+          </article>
+          <article>
+            <svg class="technology-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <rect x="10" y="15" width="70" height="25" rx="6"/>
+              <rect x="10" y="47" width="70" height="25" rx="6"/>
+              <path d="M22 28h3m8 0h3m-14 32h3m8 0h3m21-32h11"/>
+              <g class="detail" fill="#fff">
+                <path d="M58 62V52a10 10 0 1 1 20 0v10Z"/>
+                <rect x="50" y="59" width="36" height="26" rx="5"/>
+                <path d="M68 69v6"/>
+              </g>
+            </svg>
+            <h3>Локальная обработка</h3>
+            <p>Файлы обрабатываются на собственном оборудовании без передачи сторонним сервисам.</p>
+          </article>
+          <article>
+            <svg class="technology-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <circle class="surface" cx="48" cy="48" r="37"/>
+              <circle cx="48" cy="48" r="26" fill="#fff" stroke="none"/>
+              <path d="M48 11v11a26 26 0 1 1-8 1.26L36.56 12.81" fill="#fff"/>
+              <path class="detail" d="m35 49 9 9 18-21" stroke-width="4"/>
+            </svg>
+            <h3>Не&nbsp;менее&nbsp;95% успешных исправлений</h3>
+            <p>По данным внутренних испытаний. Исходный звук сохраняется там, где правка ухудшила бы звучание.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap question" id="when" aria-labelledby="when-title">
+      <h2 id="when-title">Зачем?</h2>
+      <p class="question-lead">Дефекты речи могут отвлекать или раздражать слушателя. Исправление проблемных звуков может помочь удержать его внимание.</p>
+      <p>Вовлечённость аудитории влияет на то, как часто запись попадает в рекомендации. Благодаря им автор может привлечь новых слушателей и зрителей и увеличить доход.</p>
+    </section>
+
+    <section class="section section-tinted question" aria-labelledby="audience">
+      <h2 id="audience">Кому это нужно?</h2>
+      <p class="question-lead">Прежде всего тем, чьи записи рассчитаны на широкую аудиторию и долго остаются актуальными.</p>
+      <ul class="audience-grid" role="list" aria-labelledby="audience">
+        <li>
+          <svg class="audience-icon" viewBox="0 0 96 96" aria-hidden="true">
+            <path d="M12 56V45a36 36 0 0 1 72 0v11"/>
+            <rect x="10" y="46" width="17" height="33" rx="7"/>
+            <rect x="69" y="46" width="17" height="33" rx="7"/>
+            <path class="detail" d="M39 54v10m9-18v26m9-22v18"/>
+          </svg>
+          <h3>Блогерам и подкастерам</h3>
+          <p>Выпустить интервью, даже если гость не сможет прийти на повторную запись.</p>
+        </li>
+        <li>
+          <svg class="audience-icon" viewBox="0 0 96 96" aria-hidden="true">
+            <path class="surface" d="M21 42v23q27 21 54 0V42Z"/>
+            <path class="surface" d="m6 35 42-20 42 20-42 20L6 35Z"/>
+            <path class="detail" d="m48 35 17 8v18m-2 5 2-5 2 5"/>
+          </svg>
+          <h3>Преподавателям и онлайн-школам</h3>
+          <p>Подготовить курс для нового потока или видеоинструкции для сотрудников.</p>
+        </li>
+        <li>
+          <svg class="audience-icon" viewBox="0 0 96 96" aria-hidden="true">
+            <rect x="33" y="7" width="30" height="51" rx="15"/>
+            <path class="detail" d="M22 43a26 26 0 0 0 52 0M48 69v16m-14 0h28M33 25h9m-9 10h9m12-10h9m-9 10h9"/>
+          </svg>
+          <h3>Спикерам и стендап-комикам</h3>
+          <p>Исправить речь в записи выступления, сохранив паузы и реакцию зала.</p>
+        </li>
+        <li>
+          <svg class="audience-icon" viewBox="0 0 96 96" aria-hidden="true">
+            <path class="surface" d="M12 38 8 23 79 7l4 15-71 16Zm0 0h72v39a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V38Zm15-19 13 12m8-17 13 12"/>
+            <path class="detail" d="M30 59v4m9-9v14m9-19v24m9-17v10m9-8v6"/>
+          </svg>
+          <h3>Дикторам и студиям</h3>
+          <p>Поправить отдельные звуки без повторной озвучки сцены или главы аудиокниги.</p>
+        </li>
+        <li>
+          <svg class="audience-icon" viewBox="0 0 96 96" aria-hidden="true">
+            <path class="surface" d="M11 16h60v57a8 8 0 0 0 8 8H19a8 8 0 0 1-8-8V16Z"/>
+            <path d="M71 32h16v41a8 8 0 0 1-8 8"/>
+            <path class="detail" d="M25 30h32M25 65h32M47 43h10m-10 10h10"/>
+            <rect x="25" y="43" width="12" height="10" rx="1"/>
+          </svg>
+          <h3>СМИ</h3>
+          <p>Подготовить репортаж к эфиру, сохранив голос героя и звуки с места событий.</p>
+        </li>
+        <li>
+          <svg class="audience-icon" viewBox="0 0 96 96" aria-hidden="true">
+            <path class="surface" d="M18 15h60a9 9 0 0 1 9 9v35a9 9 0 0 1-9 9H47L27 83V68h-9a9 9 0 0 1-9-9V24a9 9 0 0 1 9-9Z"/>
+            <path class="detail" d="M28 39v5m10-11v17m10-24v31m10-22v13m10-9v5"/>
+          </svg>
+          <h3>Логопедам</h3>
+          <p>Дать клиенту услышать, как могла бы звучать его речь с чётким&nbsp;«р».</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="pricing-title">Стоимость и сроки</h2></div>
+        <div class="rates">
+          <div class="trial">
+            <svg class="rate-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <rect x="15" y="42" width="66" height="42" rx="5"/>
+              <rect x="10" y="30" width="76" height="16" rx="4"/>
+              <path class="detail" d="M48 30C40 1 21 5 23 19c1 8 12 11 25 11Zm0 0C56 1 75 5 73 19c-1 8-12 11-25 11Z"/>
+              <path class="detail" d="M42 30h12v54H42Z" fill="#fff"/>
+            </svg>
+            <h3>Бесплатная проба</h3>
+            <p>При первом обращении можно прислать до&nbsp;двух роликов общей длительностью до&nbsp;одного часа.</p>
+          </div>
+          <div class="price">
+            <svg class="rate-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <circle class="surface" cx="48" cy="48" r="38"/>
+              <path class="detail" d="M39 69V27h14a12 12 0 0 1 0 24H32m0 9h23" stroke-width="4"/>
+            </svg>
+            <h3>1&nbsp;000&nbsp;₽ <span>за час записи</span></h3>
+          </div>
+        </div>
+
+        <div class="terms">
+          <article>
+            <h3>
+              <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.75 2"/>
+              </svg>&nbsp;Срок обработки
+            </h3>
+            <p>На пакет записей общей длительностью до&nbsp;пяти часов обычно уходит один рабочий день. Точный срок зависит от объёма заказа и текущей загрузки.</p>
+          </article>
+          <article>
+            <h3>
+              <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h3"/>
+              </svg>&nbsp;Оплата
+            </h3>
+            <p>Перевод на карту российского банка. Реквизиты вы получите при согласовании заказа.</p>
+          </article>
+          <article>
+            <h3>
+              <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5l8-3Z"/><path d="m8.5 12 2.3 2.3 4.7-5"/>
+              </svg>&nbsp;Гарантия
+            </h3>
+            <p>Если заметите ошибку в обработке, пришлите таймкод. Этот фрагмент исправят бесплатно.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted order" id="process" aria-labelledby="process-title">
+      <div>
+        <h2 id="process-title">Как заказать</h2>
+        <ol class="steps" role="list">
+          <li>
+            <h3>Отправьте запись</h3>
+            <p>Если планируете обрабатывать звук, лучше сначала прислать исходную запись. Готовый файл тоже подойдёт.</p>
+            <p>Прикрепите файл к письму или добавьте ссылку на скачивание с облачного диска. Укажите желаемый срок.</p>
+          </li>
+          <li>
+            <h3>Подтвердите заказ</h3>
+            <p>Стоимость и срок вы узнаете из ответного письма. Обработка начнётся только с вашего согласия.</p>
+          </li>
+          <li>
+            <h3>Получите результат</h3>
+            <p>Специалист проверит запись и отправит вам на почту готовый файл или ссылку на скачивание.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="contact" id="contacts" role="region" aria-label="Контакты">
+        <img src="audio-mail.svg" alt="" width="480" height="124">
+        <div class="address">
+          <a class="contact-link" href="mailto:antiradmin@gmail.com?subject=antiR%20%E2%80%94%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8">antiradmin@gmail.com</a>
+          <button type="button" class="copy-email" aria-label="Скопировать адрес" title="Скопировать адрес" hidden>
+            <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="8" y="8" width="13" height="13" rx="3"/>
+              <path d="M15.5 5V4.5a2 2 0 0 0-2-2h-9a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2H5"/>
+              <path class="check" d="m4 12 5 5L20 6"/>
+            </svg>
+          </button>
+        </div>
+        <span class="copy-message" role="status"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2026 antir.su. Все права защищены.</small>
+  </footer>
+</body>
+</html>
