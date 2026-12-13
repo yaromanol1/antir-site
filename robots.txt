@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://antir.su/sitemap.xml
+Sitemap: http://antir.su/sitemap.xml
